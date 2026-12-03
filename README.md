@@ -103,10 +103,10 @@ another checkout, or another machine: Cloud has no conditional promotion/deletio
 changes abort the workflow. If a process is killed, verify it exited before removing the lock directory reported by the
 next command.
 
-## Contributing
-
-Contributions are welcome. See [`AGENTS.md`](AGENTS.md) for the development workflow, commands, and conventions.
-
 ## License
 
 This project is licensed under [GPL-3.0-or-later](LICENSE.md).
+
+## Contributing
+
+Contributions are welcome. See [`AGENTS.md`](AGENTS.md) for the development workflow, commands, and conventions.
